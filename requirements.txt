@@ -1,0 +1,34 @@
+# ============================================
+# Chat with PDF - Requirements
+# 100% FREE - No paid API keys needed!
+# ============================================
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# LangChain Core
+langchain==0.2.6
+langchain-community==0.2.6
+langchain-core==0.2.10
+langchain-text-splitters>=0.2.0
+
+# Vector Store (FREE, local)
+chromadb==0.5.3
+
+# HuggingFace Embeddings (FREE, local - no API key!)
+sentence-transformers==3.0.0
+transformers==4.41.2
+torch==2.3.1
+
+# Ollama LLM (FREE, local - no API key!)
+ollama==0.2.1
+
+# PDF Processing
+pypdf==4.2.0
+pymupdf==1.24.5
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.4
